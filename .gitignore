@@ -1,0 +1,8 @@
+*.asv
+*.m~
+*.slxc
+*.mex*
+*.fig
+*.mat
+*.xlsx
+outputs/
